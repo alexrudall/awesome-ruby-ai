@@ -15,7 +15,6 @@ A list of awesome AI projects built in Ruby! 🤖❤️
 - [omniai](https://github.com/ksylvest/omniai) - OmniAI standardizes the APIs for multiple AI providers like OpenAI's Chat GPT, Mistral's LeChat, Claude's Anthropic, Google's Gemini and DeepSeek's Chat..
 - [open_router](https://github.com/OlympiaAI/open_router) - Ruby library for OpenRouter API
 - [ruby-openai](https://github.com/alexrudall/ruby-openai) - OpenAI API + Ruby!
-- [ruby_llm](https://github.com/crmne/ruby_llm) - One beautiful Ruby API for GPT, Claude, Gemini, and more.
 - [superagi](https://github.com/alexrudall/superagi) - SuperAGI + Ruby
 
 #### Vector Database Clients
@@ -64,6 +63,7 @@ A list of awesome AI projects built in Ruby! 🤖❤️
 - [LangChain.rb](https://github.com/andreibondarev/langchainrb) - Build ML/AI-supercharged applications with Ruby's LangChain
 - [raix](https://github.com/OlympiaAI/raix) - Ruby AI eXtensions
 - [ruby-openai-swarm](http://github.com/graysonchen/ruby-openai-swarm) Lightweight multi-agent orchestration, adapted from OpenAI's Swarm.
+- [ruby_llm](https://github.com/crmne/ruby_llm) - One Ruby API for chat, agents, tools, embeddings, images and audio across 23 AI providers, with Rails integration.
 - [sublayer](https://github.com/sublayerapp/sublayer) - A model-agnostic Ruby Generative AI DSL and framework. Provides base classes for building Generators, Actions, Tasks, and Agents that can be used to build AI powered applications in Ruby.
 
 ### Document Loaders
