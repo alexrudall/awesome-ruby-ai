@@ -32,6 +32,10 @@ A list of awesome AI projects built in Ruby! 🤖❤️
 - [MagmaChat](https://github.com/magma-labs/magma-chat) - Host your own custom and extensible ChatGPT-based bot platform, written in Rails 7. Tons of cool features.
 - [Monadic Chat](https://github.com/yohasebe/monadic-chat) - A highly configurable Ruby framework for creating intelligent chatbots.
 
+### Agent Platforms
+
+- [Aixle Flow](https://github.com/AixleHQ/flow) - Self-hosted Kanban board that runs AI coding agents (Claude Code, Codex, Cursor CLI and others) in containers through durable Temporal workflows, with approval and CI gates and per-session cost tracking. Written in Rails 8.
+
 ### MCP
 
 - [fast-mcp](https://github.com/yjacquin/fast-mcp)
