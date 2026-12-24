@@ -68,6 +68,7 @@ A list of awesome AI projects built in Ruby! 🤖❤️
 - [raix](https://github.com/OlympiaAI/raix) - Ruby AI eXtensions
 - [ruby-openai-swarm](http://github.com/graysonchen/ruby-openai-swarm) Lightweight multi-agent orchestration, adapted from OpenAI's Swarm.
 - [ruby_llm](https://github.com/crmne/ruby_llm) - One Ruby API for chat, agents, tools, embeddings, images and audio across 23 AI providers, with Rails integration.
+- [Solid Objects](https://github.com/cardmagic/solid-objects-ruby) - SQL-backed virtual actors for Rails, with a [one-actor-per-chat guide](https://github.com/cardmagic/solid-objects-ruby/blob/main/docs/guides/one-actor-per-chat.md): turns for one chat run in order, the reply comes from an effect, a retried turn applies once, and a scheduled follow-up survives a restart.
 - [sublayer](https://github.com/sublayerapp/sublayer) - A model-agnostic Ruby Generative AI DSL and framework. Provides base classes for building Generators, Actions, Tasks, and Agents that can be used to build AI powered applications in Ruby.
 
 ### Document Loaders
